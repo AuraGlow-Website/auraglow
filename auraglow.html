@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AuraGlow | City Gold Jewellery</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: Arial, sans-serif;
+}
+
+body{
+background:#f5f5f5;
+}
+
+header{
+background:#000;
+color:white;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 10%;
+}
+
+header h1{
+color:#d4af37;
+}
+
+nav a{
+color:white;
+margin-left:20px;
+text-decoration:none;
+}
+
+.hero{
+height:60vh;
+background:linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),
+url("https://images.unsplash.com/photo-1602751584552-8ba73aad10e1");
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+color:white;
+}
+
+.hero h2{
+font-size:40px;
+}
+
+.hero p{
+margin-top:10px;
+}
+
+.products{
+padding:60px 10%;
+}
+
+.products h2{
+text-align:center;
+margin-bottom:40px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:30px;
+}
+
+.card{
+background:white;
+border-radius:10px;
+overflow:hidden;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+.card img{
+width:100%;
+height:200px;
+object-fit:cover;
+}
+
+.card-body{
+padding:15px;
+text-align:center;
+}
+
+.price{
+color:#d4af37;
+font-weight:bold;
+margin:10px 0;
+}
+
+button{
+background:#d4af37;
+border:none;
+padding:10px 15px;
+cursor:pointer;
+border-radius:5px;
+}
+
+.about{
+background:white;
+padding:60px 10%;
+text-align:center;
+}
+
+footer{
+background:#000;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+padding:15px 20px;
+border-radius:30px;
+text-decoration:none;
+font-weight:bold;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>AuraGlow</h1>
+<nav>
+<a href="#">Home</a>
+<a href="#">Products</a>
+<a href="#">About</a>
+<a href="#">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+<div>
+<h2>Luxury City Gold Jewellery</h2>
+<p>Shine with AuraGlow ✨</p>
+</div>
+</section>
+
+<section class="products">
+
+<h2>Our Collection</h2>
+
+<div class="grid">
+
+<div class="card">
+<img src="https://via.placeholder.com/300">
+<div class="card-body">
+<h3>Gold Necklace</h3>
+<p class="price">৳3500</p>
+<button onclick="order('Gold Necklace')">Order Now</button>
+</div>
+</div>
+
+<div class="card">
+<img src="https://via.placeholder.com/300">
+<div class="card-body">
+<h3>Elegant Ring</h3>
+<p class="price">৳1200</p>
+<button onclick="order('Elegant Ring')">Order Now</button>
+</div>
+</div>
+
+<div class="card">
+<img src="https://via.placeholder.com/300">
+<div class="card-body">
+<h3>Bracelet</h3>
+<p class="price">৳1800</p>
+<button onclick="order('Bracelet')">Order Now</button>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<section class="about">
+
+<h2>About AuraGlow</h2>
+<p>
+AuraGlow offers premium quality City Gold Jewellery designed for modern elegance.
+Our mission is to bring luxury style jewellery at an affordable price.
+</p>
+
+</section>
+
+<footer>
+<p>© 2026 AuraGlow Jewellery | All Rights Reserved</p>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/8801620971709">WhatsApp Order</a>
+
+<script>
+
+function order(product){
+
+let phone="8801620971709";
+
+let text="Hello, I want to order "+product+" from AuraGlow Jewellery. Please provide details.";
+
+let url="https://wa.me/"+phone+"?text="+encodeURIComponent(text);
+
+window.open(url);
+
+}
+
+</script>
+
+</body>
+
+</html>
